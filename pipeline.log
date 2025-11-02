@@ -1,0 +1,507 @@
+2025-10-27 13:25:17,295 - INFO - Snowflake Connector for Python Version: 3.4.0, Python Version: 3.11.3, Platform: Windows-10-10.0.22631-SP0
+2025-10-27 13:25:17,295 - INFO - This connection is in OCSP Fail Open Mode. TLS Certificates would be checked for validity and revocation status. Any other Certificate Revocation related exceptions or OCSP Responder failures would be disregarded in favor of connectivity.
+2025-10-27 13:25:19,469 - INFO - query: [CREATE OR REPLACE TABLE STAGE.DAILY_VISITS_FLAT AS SELECT RAW_DATA:visit_date::D...]
+2025-10-27 13:25:20,567 - INFO - query execution done
+2025-10-27 13:25:20,567 - INFO - Number of results in first chunk: 1
+2025-10-27 13:25:20,573 - INFO - query: [CREATE OR REPLACE TABLE STAGE.GA_SESSIONS_FLAT AS SELECT RAW_DATA:visitId::STRIN...]
+2025-10-27 13:25:21,714 - INFO - query execution done
+2025-10-27 13:25:21,714 - INFO - Number of results in first chunk: 1
+2025-10-27 13:25:21,725 - INFO - closed
+2025-10-27 13:25:21,915 - INFO - No async queries seem to be running, deleting session
+2025-10-27 13:25:22,170 - INFO - Snowflake Connector for Python Version: 3.4.0, Python Version: 3.11.3, Platform: Windows-10-10.0.22631-SP0
+2025-10-27 13:25:22,171 - INFO - This connection is in OCSP Fail Open Mode. TLS Certificates would be checked for validity and revocation status. Any other Certificate Revocation related exceptions or OCSP Responder failures would be disregarded in favor of connectivity.
+2025-10-27 13:25:23,818 - INFO - query: [USE DATABASE DISH_ANALYTICS;]
+2025-10-27 13:25:24,164 - INFO - query execution done
+2025-10-27 13:25:24,164 - INFO - Number of results in first chunk: 1
+2025-10-27 13:25:24,164 - INFO - query: [USE SCHEMA MARTS;]
+2025-10-27 13:25:24,465 - INFO - query execution done
+2025-10-27 13:25:24,465 - INFO - Number of results in first chunk: 1
+2025-10-27 13:25:24,465 - INFO - query: [DROP TABLE IF EXISTS MARTS.CHANNEL_PERFORMANCE;]
+2025-10-27 13:25:25,083 - INFO - query execution done
+2025-10-27 13:25:25,083 - INFO - Number of results in first chunk: 1
+2025-10-27 13:25:25,083 - INFO - query: [DROP TABLE IF EXISTS MARTS.DAILY_PERFORMANCE_SUMMARY;]
+2025-10-27 13:25:25,482 - INFO - query execution done
+2025-10-27 13:25:25,482 - INFO - Number of results in first chunk: 1
+2025-10-27 13:25:25,482 - INFO - query: [DROP TABLE IF EXISTS MARTS.GEOGRAPHIC_PERFORMANCE;]
+2025-10-27 13:25:25,797 - INFO - query execution done
+2025-10-27 13:25:25,797 - INFO - Number of results in first chunk: 1
+2025-10-27 13:25:25,800 - INFO - query: [DROP TABLE IF EXISTS MARTS.DEVICE_PERFORMANCE;]
+2025-10-27 13:25:26,144 - INFO - query execution done
+2025-10-27 13:25:26,144 - INFO - Number of results in first chunk: 1
+2025-10-27 13:25:26,144 - INFO - query: [CREATE OR REPLACE TABLE MARTS.DAILY_PERFORMANCE_SUMMARY AS SELECT visit_date, SU...]
+2025-10-27 13:25:27,237 - INFO - query execution done
+2025-10-27 13:25:27,237 - INFO - Number of results in first chunk: 1
+2025-10-27 13:25:27,237 - INFO - query: [CREATE OR REPLACE TABLE MARTS.CHANNEL_PERFORMANCE AS SELECT channel_grouping, CO...]
+2025-10-27 13:25:28,453 - INFO - query execution done
+2025-10-27 13:25:28,456 - INFO - Number of results in first chunk: 1
+2025-10-27 13:25:28,456 - INFO - query: [CREATE OR REPLACE TABLE MARTS.GEOGRAPHIC_PERFORMANCE AS SELECT geo_country, COUN...]
+2025-10-27 13:25:29,586 - INFO - query execution done
+2025-10-27 13:25:29,586 - INFO - Number of results in first chunk: 1
+2025-10-27 13:25:29,586 - INFO - query: [CREATE OR REPLACE TABLE MARTS.DEVICE_PERFORMANCE AS SELECT device_browser, devic...]
+2025-10-27 13:25:29,848 - INFO - query execution done
+2025-10-27 13:25:29,873 - INFO - Snowflake Connector for Python Version: 3.4.0, Python Version: 3.11.3, Platform: Windows-10-10.0.22631-SP0
+2025-10-27 13:25:29,873 - INFO - This connection is in OCSP Fail Open Mode. TLS Certificates would be checked for validity and revocation status. Any other Certificate Revocation related exceptions or OCSP Responder failures would be disregarded in favor of connectivity.
+2025-10-27 13:25:31,631 - INFO - query: [INSERT INTO MARTS.PIPELINE_METADATA VALUES ('prod_20251027_132517', '2025-10-27 ...]
+2025-10-27 13:25:31,911 - INFO - query execution done
+2025-10-27 13:25:31,927 - INFO - closed
+2025-10-27 13:25:32,133 - INFO - No async queries seem to be running, deleting session
+2025-10-27 13:25:32,430 - INFO - closed
+2025-10-27 13:25:32,430 - INFO - No async queries seem to be running, deleting session
+2025-10-27 13:29:40,799 - INFO - STARTING PRODUCTION PIPELINE - Batch: prod_20251027_132940
+2025-10-27 13:29:40,799 - INFO - Starting: Refresh Stage Tables
+2025-10-27 13:29:40,799 - INFO - Snowflake Connector for Python Version: 3.4.0, Python Version: 3.11.3, Platform: Windows-10-10.0.22631-SP0
+2025-10-27 13:29:40,799 - INFO - This connection is in OCSP Fail Open Mode. TLS Certificates would be checked for validity and revocation status. Any other Certificate Revocation related exceptions or OCSP Responder failures would be disregarded in favor of connectivity.
+2025-10-27 13:29:42,566 - INFO - query: [CREATE OR REPLACE TABLE STAGE.DAILY_VISITS_FLAT AS SELECT RAW_DATA:visit_date::D...]
+2025-10-27 13:29:43,749 - INFO - query execution done
+2025-10-27 13:29:43,749 - INFO - Number of results in first chunk: 1
+2025-10-27 13:29:43,749 - INFO - DAILY_VISITS_FLAT refreshed
+2025-10-27 13:29:43,750 - INFO - query: [CREATE OR REPLACE TABLE STAGE.GA_SESSIONS_FLAT AS SELECT RAW_DATA:visitId::STRIN...]
+2025-10-27 13:29:46,208 - INFO - query execution done
+2025-10-27 13:29:46,208 - INFO - Number of results in first chunk: 1
+2025-10-27 13:29:46,208 - INFO - GA_SESSIONS_FLAT refreshed
+2025-10-27 13:29:46,208 - INFO - closed
+2025-10-27 13:29:46,406 - INFO - No async queries seem to be running, deleting session
+2025-10-27 13:29:46,638 - INFO - Completed: Refresh Stage Tables
+2025-10-27 13:29:46,638 - INFO - Starting: Refresh Mart Tables
+2025-10-27 13:29:46,638 - INFO - Snowflake Connector for Python Version: 3.4.0, Python Version: 3.11.3, Platform: Windows-10-10.0.22631-SP0
+2025-10-27 13:29:46,638 - INFO - This connection is in OCSP Fail Open Mode. TLS Certificates would be checked for validity and revocation status. Any other Certificate Revocation related exceptions or OCSP Responder failures would be disregarded in favor of connectivity.
+2025-10-27 13:29:48,269 - INFO - query: [USE DATABASE DISH_ANALYTICS;]
+2025-10-27 13:29:48,541 - INFO - query execution done
+2025-10-27 13:29:48,541 - INFO - Number of results in first chunk: 1
+2025-10-27 13:29:48,541 - INFO - query: [USE SCHEMA MARTS;]
+2025-10-27 13:29:48,848 - INFO - query execution done
+2025-10-27 13:29:48,849 - INFO - Number of results in first chunk: 1
+2025-10-27 13:29:48,849 - INFO - query: [DROP TABLE IF EXISTS MARTS.CHANNEL_PERFORMANCE;]
+2025-10-27 13:29:49,206 - INFO - query execution done
+2025-10-27 13:29:49,206 - INFO - Number of results in first chunk: 1
+2025-10-27 13:29:49,206 - INFO - query: [DROP TABLE IF EXISTS MARTS.DAILY_PERFORMANCE_SUMMARY;]
+2025-10-27 13:29:49,687 - INFO - query execution done
+2025-10-27 13:29:49,687 - INFO - Number of results in first chunk: 1
+2025-10-27 13:29:49,687 - INFO - query: [DROP TABLE IF EXISTS MARTS.GEOGRAPHIC_PERFORMANCE;]
+2025-10-27 13:29:49,998 - INFO - query execution done
+2025-10-27 13:29:49,999 - INFO - Number of results in first chunk: 1
+2025-10-27 13:29:49,999 - INFO - query: [DROP TABLE IF EXISTS MARTS.DEVICE_PERFORMANCE;]
+2025-10-27 13:29:50,298 - INFO - query execution done
+2025-10-27 13:29:50,298 - INFO - Number of results in first chunk: 1
+2025-10-27 13:29:50,299 - INFO - query: [CREATE OR REPLACE TABLE MARTS.DAILY_PERFORMANCE_SUMMARY AS SELECT visit_date, SU...]
+2025-10-27 13:29:51,435 - INFO - query execution done
+2025-10-27 13:29:51,435 - INFO - Number of results in first chunk: 1
+2025-10-27 13:29:51,435 - INFO - query: [CREATE OR REPLACE TABLE MARTS.CHANNEL_PERFORMANCE AS SELECT channel_grouping, CO...]
+2025-10-27 13:29:52,668 - INFO - query execution done
+2025-10-27 13:29:52,668 - INFO - Number of results in first chunk: 1
+2025-10-27 13:29:52,668 - INFO - query: [CREATE OR REPLACE TABLE MARTS.GEOGRAPHIC_PERFORMANCE AS SELECT geo_country, COUN...]
+2025-10-27 13:29:53,988 - INFO - query execution done
+2025-10-27 13:29:53,988 - INFO - Number of results in first chunk: 1
+2025-10-27 13:29:53,988 - INFO - query: [CREATE OR REPLACE TABLE MARTS.DEVICE_PERFORMANCE AS SELECT device_browser, devic...]
+2025-10-27 13:29:55,333 - INFO - query execution done
+2025-10-27 13:29:55,333 - INFO - Number of results in first chunk: 1
+2025-10-27 13:29:55,333 - INFO - closed
+2025-10-27 13:29:55,532 - INFO - No async queries seem to be running, deleting session
+2025-10-27 13:29:56,364 - INFO - All mart tables refreshed
+2025-10-27 13:29:56,364 - INFO - Completed: Refresh Mart Tables
+2025-10-27 13:29:56,364 - INFO - Starting: Data Quality Checks
+2025-10-27 13:29:56,364 - INFO - Snowflake Connector for Python Version: 3.4.0, Python Version: 3.11.3, Platform: Windows-10-10.0.22631-SP0
+2025-10-27 13:29:56,364 - INFO - This connection is in OCSP Fail Open Mode. TLS Certificates would be checked for validity and revocation status. Any other Certificate Revocation related exceptions or OCSP Responder failures would be disregarded in favor of connectivity.
+2025-10-27 13:29:58,134 - INFO - query: [SELECT COUNT(*) FROM RAW.DAILY_VISITS]
+2025-10-27 13:29:58,495 - INFO - query execution done
+2025-10-27 13:29:58,495 - INFO - Number of results in first chunk: 1
+2025-10-27 13:29:58,502 - INFO - RAW Daily Visits count: 2 - PASS
+2025-10-27 13:29:58,502 - INFO - query: [SELECT COUNT(*) FROM RAW.GA_SESSIONS]
+2025-10-27 13:29:58,778 - INFO - query execution done
+2025-10-27 13:29:58,778 - INFO - Number of results in first chunk: 1
+2025-10-27 13:29:58,778 - INFO - RAW GA Sessions count: 3851 - PASS
+2025-10-27 13:29:58,778 - INFO - query: [SELECT COUNT(*) FROM STAGE.DAILY_VISITS_FLAT]
+2025-10-27 13:29:59,205 - INFO - query execution done
+2025-10-27 13:29:59,206 - INFO - Number of results in first chunk: 1
+2025-10-27 13:29:59,206 - INFO - STAGE Daily Visits count: 2 - PASS
+2025-10-27 13:29:59,206 - INFO - query: [SELECT COUNT(*) FROM STAGE.GA_SESSIONS_FLAT]
+2025-10-27 13:29:59,420 - INFO - query execution done
+2025-10-27 13:29:59,427 - INFO - Number of results in first chunk: 1
+2025-10-27 13:29:59,427 - INFO - STAGE GA Sessions count: 3851 - PASS
+2025-10-27 13:29:59,427 - INFO - query: [SELECT COUNT(*) FROM MARTS.DAILY_PERFORMANCE_SUMMARY]
+2025-10-27 13:29:59,773 - INFO - query execution done
+2025-10-27 13:29:59,773 - INFO - Number of results in first chunk: 1
+2025-10-27 13:29:59,773 - INFO - MART Daily Performance: 2 - PASS
+2025-10-27 13:29:59,773 - INFO - query: [SELECT COUNT(*) FROM MARTS.CHANNEL_PERFORMANCE]
+2025-10-27 13:30:00,141 - INFO - query execution done
+2025-10-27 13:30:00,141 - INFO - Number of results in first chunk: 1
+2025-10-27 13:30:00,141 - INFO - MART Channel Performance: 7 - PASS
+2025-10-27 13:30:00,141 - INFO - query: [SELECT MAX(LOAD_TIMESTAMP) FROM RAW.DAILY_VISITS]
+2025-10-27 13:30:00,480 - INFO - query execution done
+2025-10-27 13:30:00,480 - INFO - Number of results in first chunk: 1
+2025-10-27 13:30:00,480 - ERROR - Data quality checks failed: '>' not supported between instances of 'datetime.datetime' and 'int'
+2025-10-27 13:30:00,480 - ERROR - Pipeline failed at: Data Quality Checks
+2025-10-27 13:30:00,485 - INFO - Snowflake Connector for Python Version: 3.4.0, Python Version: 3.11.3, Platform: Windows-10-10.0.22631-SP0
+2025-10-27 13:30:00,485 - INFO - This connection is in OCSP Fail Open Mode. TLS Certificates would be checked for validity and revocation status. Any other Certificate Revocation related exceptions or OCSP Responder failures would be disregarded in favor of connectivity.
+2025-10-27 13:30:01,698 - INFO - closed
+2025-10-27 13:30:01,698 - INFO - No async queries seem to be running, deleting session
+2025-10-27 13:30:02,615 - INFO - query: [INSERT INTO MARTS.PIPELINE_METADATA VALUES ('prod_20251027_132940', '2025-10-27 ...]
+2025-10-27 13:30:02,861 - INFO - query execution done
+2025-10-27 13:30:02,876 - INFO - closed
+2025-10-27 13:30:03,083 - INFO - No async queries seem to be running, deleting session
+2025-10-27 13:31:27,869 - INFO - STARTING PRODUCTION PIPELINE - Batch: prod_20251027_133127
+2025-10-27 13:31:27,869 - INFO - Starting: Refresh Stage Tables
+2025-10-27 13:31:27,869 - INFO - Snowflake Connector for Python Version: 3.4.0, Python Version: 3.11.3, Platform: Windows-10-10.0.22631-SP0
+2025-10-27 13:31:27,869 - INFO - This connection is in OCSP Fail Open Mode. TLS Certificates would be checked for validity and revocation status. Any other Certificate Revocation related exceptions or OCSP Responder failures would be disregarded in favor of connectivity.
+2025-10-27 13:31:29,840 - INFO - query: [CREATE OR REPLACE TABLE STAGE.DAILY_VISITS_FLAT AS SELECT RAW_DATA:visit_date::D...]
+2025-10-27 13:31:30,967 - INFO - query execution done
+2025-10-27 13:31:30,967 - INFO - Number of results in first chunk: 1
+2025-10-27 13:31:30,967 - INFO - DAILY_VISITS_FLAT refreshed
+2025-10-27 13:31:30,969 - INFO - query: [CREATE OR REPLACE TABLE STAGE.GA_SESSIONS_FLAT AS SELECT RAW_DATA:visitId::STRIN...]
+2025-10-27 13:31:32,096 - INFO - query execution done
+2025-10-27 13:31:32,096 - INFO - Number of results in first chunk: 1
+2025-10-27 13:31:32,096 - INFO - GA_SESSIONS_FLAT refreshed
+2025-10-27 13:31:32,096 - INFO - closed
+2025-10-27 13:31:32,311 - INFO - No async queries seem to be running, deleting session
+2025-10-27 13:31:32,557 - INFO - Completed: Refresh Stage Tables
+2025-10-27 13:31:32,557 - INFO - Starting: Refresh Mart Tables
+2025-10-27 13:31:32,557 - INFO - Snowflake Connector for Python Version: 3.4.0, Python Version: 3.11.3, Platform: Windows-10-10.0.22631-SP0
+2025-10-27 13:31:32,557 - INFO - This connection is in OCSP Fail Open Mode. TLS Certificates would be checked for validity and revocation status. Any other Certificate Revocation related exceptions or OCSP Responder failures would be disregarded in favor of connectivity.
+2025-10-27 13:31:34,147 - INFO - query: [USE DATABASE DISH_ANALYTICS;]
+2025-10-27 13:31:34,423 - INFO - query execution done
+2025-10-27 13:31:34,423 - INFO - Number of results in first chunk: 1
+2025-10-27 13:31:34,423 - INFO - query: [USE SCHEMA MARTS;]
+2025-10-27 13:31:34,715 - INFO - query execution done
+2025-10-27 13:31:34,715 - INFO - Number of results in first chunk: 1
+2025-10-27 13:31:34,715 - INFO - query: [DROP TABLE IF EXISTS MARTS.CHANNEL_PERFORMANCE;]
+2025-10-27 13:31:35,105 - INFO - query execution done
+2025-10-27 13:31:35,107 - INFO - Number of results in first chunk: 1
+2025-10-27 13:31:35,107 - INFO - query: [DROP TABLE IF EXISTS MARTS.DAILY_PERFORMANCE_SUMMARY;]
+2025-10-27 13:31:35,514 - INFO - query execution done
+2025-10-27 13:31:35,514 - INFO - Number of results in first chunk: 1
+2025-10-27 13:31:35,514 - INFO - query: [DROP TABLE IF EXISTS MARTS.GEOGRAPHIC_PERFORMANCE;]
+2025-10-27 13:31:35,982 - INFO - query execution done
+2025-10-27 13:31:35,982 - INFO - Number of results in first chunk: 1
+2025-10-27 13:31:35,982 - INFO - query: [DROP TABLE IF EXISTS MARTS.DEVICE_PERFORMANCE;]
+2025-10-27 13:31:36,491 - INFO - query execution done
+2025-10-27 13:31:36,493 - INFO - Number of results in first chunk: 1
+2025-10-27 13:31:36,493 - INFO - query: [CREATE OR REPLACE TABLE MARTS.DAILY_PERFORMANCE_SUMMARY AS SELECT visit_date, SU...]
+2025-10-27 13:31:38,141 - INFO - query execution done
+2025-10-27 13:31:38,141 - INFO - Number of results in first chunk: 1
+2025-10-27 13:31:38,141 - INFO - query: [CREATE OR REPLACE TABLE MARTS.CHANNEL_PERFORMANCE AS SELECT channel_grouping, CO...]
+2025-10-27 13:31:39,286 - INFO - query execution done
+2025-10-27 13:31:39,292 - INFO - Number of results in first chunk: 1
+2025-10-27 13:31:39,292 - INFO - query: [CREATE OR REPLACE TABLE MARTS.GEOGRAPHIC_PERFORMANCE AS SELECT geo_country, COUN...]
+2025-10-27 13:31:40,142 - INFO - query execution done
+2025-10-27 13:31:40,142 - INFO - Number of results in first chunk: 1
+2025-10-27 13:31:40,142 - INFO - query: [CREATE OR REPLACE TABLE MARTS.DEVICE_PERFORMANCE AS SELECT device_browser, devic...]
+2025-10-27 13:31:41,215 - INFO - query execution done
+2025-10-27 13:31:41,217 - INFO - Number of results in first chunk: 1
+2025-10-27 13:31:41,217 - INFO - closed
+2025-10-27 13:31:41,414 - INFO - No async queries seem to be running, deleting session
+2025-10-27 13:31:42,231 - INFO - All mart tables refreshed
+2025-10-27 13:31:42,231 - INFO - Completed: Refresh Mart Tables
+2025-10-27 13:31:42,231 - INFO - Starting: Data Quality Checks
+2025-10-27 13:31:42,231 - INFO - Snowflake Connector for Python Version: 3.4.0, Python Version: 3.11.3, Platform: Windows-10-10.0.22631-SP0
+2025-10-27 13:31:42,231 - INFO - This connection is in OCSP Fail Open Mode. TLS Certificates would be checked for validity and revocation status. Any other Certificate Revocation related exceptions or OCSP Responder failures would be disregarded in favor of connectivity.
+2025-10-27 13:31:43,916 - INFO - query: [SELECT COUNT(*) FROM RAW.DAILY_VISITS]
+2025-10-27 13:31:44,145 - INFO - query execution done
+2025-10-27 13:31:44,158 - INFO - Number of results in first chunk: 1
+2025-10-27 13:31:44,161 - INFO - RAW Daily Visits count: 2 - PASS
+2025-10-27 13:31:44,161 - INFO - query: [SELECT COUNT(*) FROM RAW.GA_SESSIONS]
+2025-10-27 13:31:44,413 - INFO - query execution done
+2025-10-27 13:31:44,414 - INFO - Number of results in first chunk: 1
+2025-10-27 13:31:44,414 - INFO - RAW GA Sessions count: 3851 - PASS
+2025-10-27 13:31:44,414 - INFO - query: [SELECT COUNT(*) FROM STAGE.DAILY_VISITS_FLAT]
+2025-10-27 13:31:44,692 - INFO - query execution done
+2025-10-27 13:31:44,692 - INFO - Number of results in first chunk: 1
+2025-10-27 13:31:44,692 - INFO - STAGE Daily Visits count: 2 - PASS
+2025-10-27 13:31:44,692 - INFO - query: [SELECT COUNT(*) FROM STAGE.GA_SESSIONS_FLAT]
+2025-10-27 13:31:45,001 - INFO - query execution done
+2025-10-27 13:31:45,014 - INFO - Number of results in first chunk: 1
+2025-10-27 13:31:45,015 - INFO - STAGE GA Sessions count: 3851 - PASS
+2025-10-27 13:31:45,015 - INFO - query: [SELECT COUNT(*) FROM MARTS.DAILY_PERFORMANCE_SUMMARY]
+2025-10-27 13:31:45,360 - INFO - query execution done
+2025-10-27 13:31:45,361 - INFO - Number of results in first chunk: 1
+2025-10-27 13:31:45,361 - INFO - MART Daily Performance: 2 - PASS
+2025-10-27 13:31:45,361 - INFO - query: [SELECT COUNT(*) FROM MARTS.CHANNEL_PERFORMANCE]
+2025-10-27 13:31:45,640 - INFO - query execution done
+2025-10-27 13:31:45,640 - INFO - Number of results in first chunk: 1
+2025-10-27 13:31:45,640 - INFO - MART Channel Performance: 7 - PASS
+2025-10-27 13:31:45,640 - INFO - query: [SELECT COUNT(*) FROM MARTS.GEOGRAPHIC_PERFORMANCE]
+2025-10-27 13:31:45,901 - INFO - query execution done
+2025-10-27 13:31:45,916 - INFO - Number of results in first chunk: 1
+2025-10-27 13:31:45,916 - INFO - MART Geographic Performance: 114 - PASS
+2025-10-27 13:31:45,916 - INFO - query: [SELECT COUNT(*) FROM MARTS.DEVICE_PERFORMANCE]
+2025-10-27 13:31:46,195 - INFO - query execution done
+2025-10-27 13:31:46,195 - INFO - Number of results in first chunk: 1
+2025-10-27 13:31:46,195 - INFO - MART Device Performance: 26 - PASS
+2025-10-27 13:31:46,196 - INFO - query: [SELECT MAX(LOAD_TIMESTAMP) FROM RAW.DAILY_VISITS]
+2025-10-27 13:31:46,450 - INFO - query execution done
+2025-10-27 13:31:46,450 - INFO - Number of results in first chunk: 1
+2025-10-27 13:31:46,450 - INFO - Data Freshness: Last load at 2025-10-27 02:30:57.506000
+2025-10-27 13:31:46,450 - INFO - closed
+2025-10-27 13:31:46,661 - INFO - No async queries seem to be running, deleting session
+2025-10-27 13:31:46,894 - INFO - Completed: Data Quality Checks
+2025-10-27 13:31:46,894 - INFO - Starting: Update Pipeline Metadata
+2025-10-27 13:31:46,894 - INFO - Snowflake Connector for Python Version: 3.4.0, Python Version: 3.11.3, Platform: Windows-10-10.0.22631-SP0
+2025-10-27 13:31:46,894 - INFO - This connection is in OCSP Fail Open Mode. TLS Certificates would be checked for validity and revocation status. Any other Certificate Revocation related exceptions or OCSP Responder failures would be disregarded in favor of connectivity.
+2025-10-27 13:31:48,641 - INFO - query: [CREATE TABLE IF NOT EXISTS MARTS.PIPELINE_METADATA ( BATCH_ID STRING, RUN_TIMEST...]
+2025-10-27 13:31:49,198 - INFO - query execution done
+2025-10-27 13:31:49,198 - INFO - Number of results in first chunk: 1
+2025-10-27 13:31:49,198 - INFO - query: [SELECT COUNT(*) FROM RAW.GA_SESSIONS]
+2025-10-27 13:31:49,444 - INFO - query execution done
+2025-10-27 13:31:49,455 - INFO - Number of results in first chunk: 1
+2025-10-27 13:31:49,455 - INFO - query: [INSERT INTO MARTS.PIPELINE_METADATA VALUES ('prod_20251027_133127', '2025-10-27 ...]
+2025-10-27 13:31:50,113 - INFO - query execution done
+2025-10-27 13:31:50,114 - INFO - query: [COMMIT]
+2025-10-27 13:31:50,388 - INFO - query execution done
+2025-10-27 13:31:50,388 - INFO - Number of results in first chunk: 1
+2025-10-27 13:31:50,388 - INFO - closed
+2025-10-27 13:31:50,594 - INFO - No async queries seem to be running, deleting session
+2025-10-27 13:31:51,034 - INFO - Pipeline metadata updated: 3851 records
+2025-10-27 13:31:51,034 - INFO - Completed: Update Pipeline Metadata
+2025-10-27 13:31:51,034 - INFO - PRODUCTION PIPELINE COMPLETED SUCCESSFULLY in 23.17 seconds
+2025-10-27 13:31:51,034 - INFO - Snowflake Connector for Python Version: 3.4.0, Python Version: 3.11.3, Platform: Windows-10-10.0.22631-SP0
+2025-10-27 13:31:51,036 - INFO - This connection is in OCSP Fail Open Mode. TLS Certificates would be checked for validity and revocation status. Any other Certificate Revocation related exceptions or OCSP Responder failures would be disregarded in favor of connectivity.
+2025-10-27 13:31:52,994 - INFO - query: [INSERT INTO MARTS.PIPELINE_METADATA VALUES ('prod_20251027_133127', '2025-10-27 ...]
+2025-10-27 13:31:53,609 - INFO - query execution done
+2025-10-27 13:31:53,609 - INFO - query: [COMMIT]
+2025-10-27 13:31:53,900 - INFO - query execution done
+2025-10-27 13:31:53,900 - INFO - Number of results in first chunk: 1
+2025-10-27 13:31:53,900 - INFO - closed
+2025-10-27 13:31:54,103 - INFO - No async queries seem to be running, deleting session
+2025-10-27 15:00:31,078 - INFO - STARTING PRODUCTION PIPELINE - Batch: prod_20251027_150031
+2025-10-27 15:00:31,078 - INFO - Starting: Refresh Stage Tables
+2025-10-27 15:00:31,078 - INFO - Snowflake Connector for Python Version: 3.4.0, Python Version: 3.11.3, Platform: Windows-10-10.0.22631-SP0
+2025-10-27 15:00:31,078 - INFO - This connection is in OCSP Fail Open Mode. TLS Certificates would be checked for validity and revocation status. Any other Certificate Revocation related exceptions or OCSP Responder failures would be disregarded in favor of connectivity.
+2025-10-27 15:00:32,455 - INFO - query: [CREATE OR REPLACE TABLE STAGE.DAILY_VISITS_FLAT AS SELECT RAW_DATA:visit_date::D...]
+2025-10-27 15:00:34,711 - INFO - query execution done
+2025-10-27 15:00:34,711 - INFO - Number of results in first chunk: 1
+2025-10-27 15:00:34,711 - INFO - DAILY_VISITS_FLAT refreshed
+2025-10-27 15:00:34,711 - INFO - query: [CREATE OR REPLACE TABLE STAGE.GA_SESSIONS_FLAT AS SELECT RAW_DATA:visitId::STRIN...]
+2025-10-27 15:00:37,040 - INFO - query execution done
+2025-10-27 15:00:37,040 - INFO - Number of results in first chunk: 1
+2025-10-27 15:00:37,040 - INFO - GA_SESSIONS_FLAT refreshed
+2025-10-27 15:00:37,040 - INFO - closed
+2025-10-27 15:00:37,252 - INFO - No async queries seem to be running, deleting session
+2025-10-27 15:00:37,474 - INFO - Completed: Refresh Stage Tables
+2025-10-27 15:00:37,474 - INFO - Starting: Refresh Mart Tables
+2025-10-27 15:00:37,474 - INFO - Snowflake Connector for Python Version: 3.4.0, Python Version: 3.11.3, Platform: Windows-10-10.0.22631-SP0
+2025-10-27 15:00:37,474 - INFO - This connection is in OCSP Fail Open Mode. TLS Certificates would be checked for validity and revocation status. Any other Certificate Revocation related exceptions or OCSP Responder failures would be disregarded in favor of connectivity.
+2025-10-27 15:00:38,990 - INFO - query: [USE DATABASE DISH_ANALYTICS;]
+2025-10-27 15:00:39,334 - INFO - query execution done
+2025-10-27 15:00:39,334 - INFO - Number of results in first chunk: 1
+2025-10-27 15:00:39,334 - INFO - query: [USE SCHEMA MARTS;]
+2025-10-27 15:00:39,677 - INFO - query execution done
+2025-10-27 15:00:39,693 - INFO - Number of results in first chunk: 1
+2025-10-27 15:00:39,693 - INFO - query: [DROP TABLE IF EXISTS MARTS.CHANNEL_PERFORMANCE;]
+2025-10-27 15:00:40,147 - INFO - query execution done
+2025-10-27 15:00:40,147 - INFO - Number of results in first chunk: 1
+2025-10-27 15:00:40,147 - INFO - query: [DROP TABLE IF EXISTS MARTS.DAILY_PERFORMANCE_SUMMARY;]
+2025-10-27 15:00:41,166 - INFO - query execution done
+2025-10-27 15:00:41,166 - INFO - Number of results in first chunk: 1
+2025-10-27 15:00:41,166 - INFO - query: [DROP TABLE IF EXISTS MARTS.GEOGRAPHIC_PERFORMANCE;]
+2025-10-27 15:00:41,637 - INFO - query execution done
+2025-10-27 15:00:41,647 - INFO - Number of results in first chunk: 1
+2025-10-27 15:00:41,648 - INFO - query: [DROP TABLE IF EXISTS MARTS.DEVICE_PERFORMANCE;]
+2025-10-27 15:00:41,994 - INFO - query execution done
+2025-10-27 15:00:42,007 - INFO - Number of results in first chunk: 1
+2025-10-27 15:00:42,007 - INFO - query: [CREATE OR REPLACE TABLE MARTS.DAILY_PERFORMANCE_SUMMARY AS SELECT visit_date, SU...]
+2025-10-27 15:00:43,330 - INFO - query execution done
+2025-10-27 15:00:43,330 - INFO - Number of results in first chunk: 1
+2025-10-27 15:00:43,330 - INFO - query: [CREATE OR REPLACE TABLE MARTS.CHANNEL_PERFORMANCE AS SELECT channel_grouping, CO...]
+2025-10-27 15:00:44,569 - INFO - query execution done
+2025-10-27 15:00:44,579 - INFO - Number of results in first chunk: 1
+2025-10-27 15:00:44,580 - INFO - query: [CREATE OR REPLACE TABLE MARTS.GEOGRAPHIC_PERFORMANCE AS SELECT geo_country, COUN...]
+2025-10-27 15:00:45,702 - INFO - query execution done
+2025-10-27 15:00:45,702 - INFO - Number of results in first chunk: 1
+2025-10-27 15:00:45,702 - INFO - query: [CREATE OR REPLACE TABLE MARTS.DEVICE_PERFORMANCE AS SELECT device_browser, devic...]
+2025-10-27 15:00:46,711 - INFO - query execution done
+2025-10-27 15:00:46,712 - INFO - Number of results in first chunk: 1
+2025-10-27 15:00:46,712 - INFO - closed
+2025-10-27 15:00:46,923 - INFO - No async queries seem to be running, deleting session
+2025-10-27 15:00:47,283 - INFO - All mart tables refreshed
+2025-10-27 15:00:47,283 - INFO - Completed: Refresh Mart Tables
+2025-10-27 15:00:47,283 - INFO - Starting: Data Quality Checks
+2025-10-27 15:00:47,283 - INFO - Snowflake Connector for Python Version: 3.4.0, Python Version: 3.11.3, Platform: Windows-10-10.0.22631-SP0
+2025-10-27 15:00:47,283 - INFO - This connection is in OCSP Fail Open Mode. TLS Certificates would be checked for validity and revocation status. Any other Certificate Revocation related exceptions or OCSP Responder failures would be disregarded in favor of connectivity.
+2025-10-27 15:00:48,557 - INFO - query: [SELECT COUNT(*) FROM RAW.DAILY_VISITS]
+2025-10-27 15:00:48,802 - INFO - query execution done
+2025-10-27 15:00:48,802 - INFO - Number of results in first chunk: 1
+2025-10-27 15:00:48,839 - INFO - RAW Daily Visits count: 3 - PASS
+2025-10-27 15:00:48,840 - INFO - query: [SELECT COUNT(*) FROM RAW.GA_SESSIONS]
+2025-10-27 15:00:49,211 - INFO - query execution done
+2025-10-27 15:00:49,225 - INFO - Number of results in first chunk: 1
+2025-10-27 15:00:49,225 - INFO - RAW GA Sessions count: 6741 - PASS
+2025-10-27 15:00:49,225 - INFO - query: [SELECT COUNT(*) FROM STAGE.DAILY_VISITS_FLAT]
+2025-10-27 15:00:49,591 - INFO - query execution done
+2025-10-27 15:00:49,591 - INFO - Number of results in first chunk: 1
+2025-10-27 15:00:49,591 - INFO - STAGE Daily Visits count: 3 - PASS
+2025-10-27 15:00:49,591 - INFO - query: [SELECT COUNT(*) FROM STAGE.GA_SESSIONS_FLAT]
+2025-10-27 15:00:49,829 - INFO - query execution done
+2025-10-27 15:00:49,829 - INFO - Number of results in first chunk: 1
+2025-10-27 15:00:49,829 - INFO - STAGE GA Sessions count: 6741 - PASS
+2025-10-27 15:00:49,829 - INFO - query: [SELECT COUNT(*) FROM MARTS.DAILY_PERFORMANCE_SUMMARY]
+2025-10-27 15:00:50,164 - INFO - query execution done
+2025-10-27 15:00:50,174 - INFO - Number of results in first chunk: 1
+2025-10-27 15:00:50,174 - INFO - MART Daily Performance: 3 - PASS
+2025-10-27 15:00:50,174 - INFO - query: [SELECT COUNT(*) FROM MARTS.CHANNEL_PERFORMANCE]
+2025-10-27 15:00:50,459 - INFO - query execution done
+2025-10-27 15:00:50,459 - INFO - Number of results in first chunk: 1
+2025-10-27 15:00:50,459 - INFO - MART Channel Performance: 7 - PASS
+2025-10-27 15:00:50,459 - INFO - query: [SELECT COUNT(*) FROM MARTS.GEOGRAPHIC_PERFORMANCE]
+2025-10-27 15:00:50,741 - INFO - query execution done
+2025-10-27 15:00:50,741 - INFO - Number of results in first chunk: 1
+2025-10-27 15:00:50,741 - INFO - MART Geographic Performance: 122 - PASS
+2025-10-27 15:00:50,741 - INFO - query: [SELECT COUNT(*) FROM MARTS.DEVICE_PERFORMANCE]
+2025-10-27 15:00:51,037 - INFO - query execution done
+2025-10-27 15:00:51,037 - INFO - Number of results in first chunk: 1
+2025-10-27 15:00:51,037 - INFO - MART Device Performance: 28 - PASS
+2025-10-27 15:00:51,037 - INFO - query: [SELECT MAX(LOAD_TIMESTAMP) FROM RAW.DAILY_VISITS]
+2025-10-27 15:00:51,528 - INFO - query execution done
+2025-10-27 15:00:51,528 - INFO - Number of results in first chunk: 1
+2025-10-27 15:00:51,528 - INFO - Data Freshness: Last load at 2025-10-27 05:37:22.777000
+2025-10-27 15:00:51,528 - INFO - closed
+2025-10-27 15:00:51,742 - INFO - No async queries seem to be running, deleting session
+2025-10-27 15:00:51,973 - INFO - Completed: Data Quality Checks
+2025-10-27 15:00:51,973 - INFO - Starting: Update Pipeline Metadata
+2025-10-27 15:00:51,973 - INFO - Snowflake Connector for Python Version: 3.4.0, Python Version: 3.11.3, Platform: Windows-10-10.0.22631-SP0
+2025-10-27 15:00:51,982 - INFO - This connection is in OCSP Fail Open Mode. TLS Certificates would be checked for validity and revocation status. Any other Certificate Revocation related exceptions or OCSP Responder failures would be disregarded in favor of connectivity.
+2025-10-27 15:00:53,303 - INFO - query: [CREATE TABLE IF NOT EXISTS MARTS.PIPELINE_METADATA ( BATCH_ID STRING, RUN_TIMEST...]
+2025-10-27 15:00:53,573 - INFO - query execution done
+2025-10-27 15:00:53,573 - INFO - Number of results in first chunk: 1
+2025-10-27 15:00:53,573 - INFO - query: [SELECT COUNT(*) FROM RAW.GA_SESSIONS]
+2025-10-27 15:00:53,839 - INFO - query execution done
+2025-10-27 15:00:53,839 - INFO - Number of results in first chunk: 1
+2025-10-27 15:00:53,854 - INFO - query: [INSERT INTO MARTS.PIPELINE_METADATA VALUES ('prod_20251027_150031', '2025-10-27 ...]
+2025-10-27 15:00:54,804 - INFO - query execution done
+2025-10-27 15:00:54,804 - INFO - query: [COMMIT]
+2025-10-27 15:00:55,045 - INFO - query execution done
+2025-10-27 15:00:55,045 - INFO - Number of results in first chunk: 1
+2025-10-27 15:00:55,045 - INFO - closed
+2025-10-27 15:00:55,251 - INFO - No async queries seem to be running, deleting session
+2025-10-27 15:00:55,497 - INFO - Pipeline metadata updated: 6741 records
+2025-10-27 15:00:55,500 - INFO - Completed: Update Pipeline Metadata
+2025-10-27 15:00:55,500 - INFO - PRODUCTION PIPELINE COMPLETED SUCCESSFULLY in 24.42 seconds
+2025-10-27 15:00:55,500 - INFO - Snowflake Connector for Python Version: 3.4.0, Python Version: 3.11.3, Platform: Windows-10-10.0.22631-SP0
+2025-10-27 15:00:55,500 - INFO - This connection is in OCSP Fail Open Mode. TLS Certificates would be checked for validity and revocation status. Any other Certificate Revocation related exceptions or OCSP Responder failures would be disregarded in favor of connectivity.
+2025-10-27 15:00:56,749 - INFO - query: [INSERT INTO MARTS.PIPELINE_METADATA VALUES ('prod_20251027_150031', '2025-10-27 ...]
+2025-10-27 15:00:57,468 - INFO - query execution done
+2025-10-27 15:00:57,468 - INFO - query: [COMMIT]
+2025-10-27 15:00:57,770 - INFO - query execution done
+2025-10-27 15:00:57,770 - INFO - Number of results in first chunk: 1
+2025-10-27 15:00:57,770 - INFO - closed
+2025-10-27 15:00:58,037 - INFO - No async queries seem to be running, deleting session
+2025-10-27 16:49:20,046 - INFO - STARTING PRODUCTION PIPELINE - Batch: prod_20251027_164920
+2025-10-27 16:49:20,047 - INFO - Starting: Refresh Stage Tables
+2025-10-27 16:49:20,047 - INFO - Snowflake Connector for Python Version: 3.4.0, Python Version: 3.11.3, Platform: Windows-10-10.0.22631-SP0
+2025-10-27 16:49:20,047 - INFO - This connection is in OCSP Fail Open Mode. TLS Certificates would be checked for validity and revocation status. Any other Certificate Revocation related exceptions or OCSP Responder failures would be disregarded in favor of connectivity.
+2025-10-27 16:49:21,067 - INFO - query: [CREATE OR REPLACE TABLE STAGE.DAILY_VISITS_FLAT AS SELECT RAW_DATA:visit_date::D...]
+2025-10-27 16:49:22,244 - INFO - query execution done
+2025-10-27 16:49:22,245 - INFO - Number of results in first chunk: 1
+2025-10-27 16:49:22,245 - INFO - DAILY_VISITS_FLAT refreshed
+2025-10-27 16:49:22,245 - INFO - query: [CREATE OR REPLACE TABLE STAGE.GA_SESSIONS_FLAT AS SELECT RAW_DATA:visitId::STRIN...]
+2025-10-27 16:49:23,865 - INFO - query execution done
+2025-10-27 16:49:23,865 - INFO - Number of results in first chunk: 1
+2025-10-27 16:49:23,865 - INFO - GA_SESSIONS_FLAT refreshed
+2025-10-27 16:49:23,865 - INFO - closed
+2025-10-27 16:49:24,141 - INFO - No async queries seem to be running, deleting session
+2025-10-27 16:49:24,403 - INFO - Completed: Refresh Stage Tables
+2025-10-27 16:49:24,403 - INFO - Starting: Refresh Mart Tables
+2025-10-27 16:49:24,403 - INFO - Snowflake Connector for Python Version: 3.4.0, Python Version: 3.11.3, Platform: Windows-10-10.0.22631-SP0
+2025-10-27 16:49:24,405 - INFO - This connection is in OCSP Fail Open Mode. TLS Certificates would be checked for validity and revocation status. Any other Certificate Revocation related exceptions or OCSP Responder failures would be disregarded in favor of connectivity.
+2025-10-27 16:49:25,344 - INFO - query: [USE DATABASE DISH_ANALYTICS;]
+2025-10-27 16:49:25,668 - INFO - query execution done
+2025-10-27 16:49:25,668 - INFO - Number of results in first chunk: 1
+2025-10-27 16:49:25,669 - INFO - query: [USE SCHEMA MARTS;]
+2025-10-27 16:49:26,026 - INFO - query execution done
+2025-10-27 16:49:26,026 - INFO - Number of results in first chunk: 1
+2025-10-27 16:49:26,026 - INFO - query: [DROP TABLE IF EXISTS MARTS.CHANNEL_PERFORMANCE;]
+2025-10-27 16:49:26,354 - INFO - query execution done
+2025-10-27 16:49:26,354 - INFO - Number of results in first chunk: 1
+2025-10-27 16:49:26,354 - INFO - query: [DROP TABLE IF EXISTS MARTS.DAILY_PERFORMANCE_SUMMARY;]
+2025-10-27 16:49:26,697 - INFO - query execution done
+2025-10-27 16:49:26,697 - INFO - Number of results in first chunk: 1
+2025-10-27 16:49:26,698 - INFO - query: [DROP TABLE IF EXISTS MARTS.GEOGRAPHIC_PERFORMANCE;]
+2025-10-27 16:49:27,040 - INFO - query execution done
+2025-10-27 16:49:27,040 - INFO - Number of results in first chunk: 1
+2025-10-27 16:49:27,040 - INFO - query: [DROP TABLE IF EXISTS MARTS.DEVICE_PERFORMANCE;]
+2025-10-27 16:49:27,376 - INFO - query execution done
+2025-10-27 16:49:27,377 - INFO - Number of results in first chunk: 1
+2025-10-27 16:49:27,377 - INFO - query: [CREATE OR REPLACE TABLE MARTS.DAILY_PERFORMANCE_SUMMARY AS SELECT visit_date, SU...]
+2025-10-27 16:49:28,517 - INFO - query execution done
+2025-10-27 16:49:28,517 - INFO - Number of results in first chunk: 1
+2025-10-27 16:49:28,517 - INFO - query: [CREATE OR REPLACE TABLE MARTS.CHANNEL_PERFORMANCE AS SELECT channel_grouping, CO...]
+2025-10-27 16:49:29,764 - INFO - query execution done
+2025-10-27 16:49:29,764 - INFO - Number of results in first chunk: 1
+2025-10-27 16:49:29,764 - INFO - query: [CREATE OR REPLACE TABLE MARTS.GEOGRAPHIC_PERFORMANCE AS SELECT geo_country, COUN...]
+2025-10-27 16:49:30,820 - INFO - query execution done
+2025-10-27 16:49:30,820 - INFO - Number of results in first chunk: 1
+2025-10-27 16:49:30,821 - INFO - query: [CREATE OR REPLACE TABLE MARTS.DEVICE_PERFORMANCE AS SELECT device_browser, devic...]
+2025-10-27 16:49:32,228 - INFO - query execution done
+2025-10-27 16:49:32,229 - INFO - Number of results in first chunk: 1
+2025-10-27 16:49:32,229 - INFO - closed
+2025-10-27 16:49:32,432 - INFO - No async queries seem to be running, deleting session
+2025-10-27 16:49:32,726 - INFO - All mart tables refreshed
+2025-10-27 16:49:32,726 - INFO - Completed: Refresh Mart Tables
+2025-10-27 16:49:32,727 - INFO - Starting: Data Quality Checks
+2025-10-27 16:49:32,727 - INFO - Snowflake Connector for Python Version: 3.4.0, Python Version: 3.11.3, Platform: Windows-10-10.0.22631-SP0
+2025-10-27 16:49:32,727 - INFO - This connection is in OCSP Fail Open Mode. TLS Certificates would be checked for validity and revocation status. Any other Certificate Revocation related exceptions or OCSP Responder failures would be disregarded in favor of connectivity.
+2025-10-27 16:49:33,586 - INFO - query: [SELECT COUNT(*) FROM RAW.DAILY_VISITS]
+2025-10-27 16:49:33,888 - INFO - query execution done
+2025-10-27 16:49:33,889 - INFO - Number of results in first chunk: 1
+2025-10-27 16:49:33,894 - INFO - RAW Daily Visits count: 5 - PASS
+2025-10-27 16:49:33,895 - INFO - query: [SELECT COUNT(*) FROM RAW.GA_SESSIONS]
+2025-10-27 16:49:34,215 - INFO - query execution done
+2025-10-27 16:49:34,215 - INFO - Number of results in first chunk: 1
+2025-10-27 16:49:34,217 - INFO - RAW GA Sessions count: 9902 - PASS
+2025-10-27 16:49:34,217 - INFO - query: [SELECT COUNT(*) FROM STAGE.DAILY_VISITS_FLAT]
+2025-10-27 16:49:34,507 - INFO - query execution done
+2025-10-27 16:49:34,507 - INFO - Number of results in first chunk: 1
+2025-10-27 16:49:34,507 - INFO - STAGE Daily Visits count: 5 - PASS
+2025-10-27 16:49:34,507 - INFO - query: [SELECT COUNT(*) FROM STAGE.GA_SESSIONS_FLAT]
+2025-10-27 16:49:35,032 - INFO - query execution done
+2025-10-27 16:49:35,032 - INFO - Number of results in first chunk: 1
+2025-10-27 16:49:35,032 - INFO - STAGE GA Sessions count: 9902 - PASS
+2025-10-27 16:49:35,032 - INFO - query: [SELECT COUNT(*) FROM MARTS.DAILY_PERFORMANCE_SUMMARY]
+2025-10-27 16:49:35,369 - INFO - query execution done
+2025-10-27 16:49:35,370 - INFO - Number of results in first chunk: 1
+2025-10-27 16:49:35,370 - INFO - MART Daily Performance: 4 - PASS
+2025-10-27 16:49:35,370 - INFO - query: [SELECT COUNT(*) FROM MARTS.CHANNEL_PERFORMANCE]
+2025-10-27 16:49:35,672 - INFO - query execution done
+2025-10-27 16:49:35,673 - INFO - Number of results in first chunk: 1
+2025-10-27 16:49:35,673 - INFO - MART Channel Performance: 7 - PASS
+2025-10-27 16:49:35,673 - INFO - query: [SELECT COUNT(*) FROM MARTS.GEOGRAPHIC_PERFORMANCE]
+2025-10-27 16:49:35,971 - INFO - query execution done
+2025-10-27 16:49:35,971 - INFO - Number of results in first chunk: 1
+2025-10-27 16:49:35,971 - INFO - MART Geographic Performance: 125 - PASS
+2025-10-27 16:49:35,971 - INFO - query: [SELECT COUNT(*) FROM MARTS.DEVICE_PERFORMANCE]
+2025-10-27 16:49:36,254 - INFO - query execution done
+2025-10-27 16:49:36,254 - INFO - Number of results in first chunk: 1
+2025-10-27 16:49:36,254 - INFO - MART Device Performance: 32 - PASS
+2025-10-27 16:49:36,254 - INFO - query: [SELECT MAX(LOAD_TIMESTAMP) FROM RAW.DAILY_VISITS]
+2025-10-27 16:49:36,503 - INFO - query execution done
+2025-10-27 16:49:36,503 - INFO - Number of results in first chunk: 1
+2025-10-27 16:49:36,504 - INFO - Data Freshness: Last load at 2025-10-27 07:11:48.660000
+2025-10-27 16:49:36,504 - INFO - closed
+2025-10-27 16:49:36,707 - INFO - No async queries seem to be running, deleting session
+2025-10-27 16:49:36,974 - INFO - Completed: Data Quality Checks
+2025-10-27 16:49:36,974 - INFO - Starting: Update Pipeline Metadata
+2025-10-27 16:49:36,975 - INFO - Snowflake Connector for Python Version: 3.4.0, Python Version: 3.11.3, Platform: Windows-10-10.0.22631-SP0
+2025-10-27 16:49:36,975 - INFO - This connection is in OCSP Fail Open Mode. TLS Certificates would be checked for validity and revocation status. Any other Certificate Revocation related exceptions or OCSP Responder failures would be disregarded in favor of connectivity.
+2025-10-27 16:49:37,809 - INFO - query: [CREATE TABLE IF NOT EXISTS MARTS.PIPELINE_METADATA ( BATCH_ID STRING, RUN_TIMEST...]
+2025-10-27 16:49:38,140 - INFO - query execution done
+2025-10-27 16:49:38,140 - INFO - Number of results in first chunk: 1
+2025-10-27 16:49:38,140 - INFO - query: [SELECT COUNT(*) FROM RAW.GA_SESSIONS]
+2025-10-27 16:49:38,390 - INFO - query execution done
+2025-10-27 16:49:38,390 - INFO - Number of results in first chunk: 1
+2025-10-27 16:49:38,391 - INFO - query: [INSERT INTO MARTS.PIPELINE_METADATA VALUES ('prod_20251027_164920', '2025-10-27 ...]
+2025-10-27 16:49:39,345 - INFO - query execution done
+2025-10-27 16:49:39,346 - INFO - query: [COMMIT]
+2025-10-27 16:49:39,597 - INFO - query execution done
+2025-10-27 16:49:39,597 - INFO - Number of results in first chunk: 1
+2025-10-27 16:49:39,597 - INFO - closed
+2025-10-27 16:49:39,800 - INFO - No async queries seem to be running, deleting session
+2025-10-27 16:49:40,045 - INFO - Pipeline metadata updated: 9902 records
+2025-10-27 16:49:40,046 - INFO - Completed: Update Pipeline Metadata
+2025-10-27 16:49:40,046 - INFO - PRODUCTION PIPELINE COMPLETED SUCCESSFULLY in 20.00 seconds
+2025-10-27 16:49:40,046 - INFO - Snowflake Connector for Python Version: 3.4.0, Python Version: 3.11.3, Platform: Windows-10-10.0.22631-SP0
+2025-10-27 16:49:40,046 - INFO - This connection is in OCSP Fail Open Mode. TLS Certificates would be checked for validity and revocation status. Any other Certificate Revocation related exceptions or OCSP Responder failures would be disregarded in favor of connectivity.
+2025-10-27 16:49:40,919 - INFO - query: [INSERT INTO MARTS.PIPELINE_METADATA VALUES ('prod_20251027_164920', '2025-10-27 ...]
+2025-10-27 16:49:41,563 - INFO - query execution done
+2025-10-27 16:49:41,565 - INFO - query: [COMMIT]
+2025-10-27 16:49:41,836 - INFO - query execution done
+2025-10-27 16:49:41,836 - INFO - Number of results in first chunk: 1
+2025-10-27 16:49:41,836 - INFO - closed
+2025-10-27 16:49:42,053 - INFO - No async queries seem to be running, deleting session
